@@ -535,6 +535,16 @@ function fmtMonth(y, m) { return `${y}년 ${m}월`; }
 function todayStr() { return new Date().toISOString().slice(0, 10); }
 function num(n) { return Number(n).toLocaleString(); }
 
+// 포수를 "박스+짜투리포" 형식으로 변환
+function boxStr(pouches, size) {
+  const perBox = size === 200 ? 22 : 15;
+  const boxes = Math.floor(pouches / perBox);
+  const rem = pouches % perBox;
+  if (boxes === 0) return `${rem}포`;
+  if (rem === 0) return `${num(boxes)}박스`;
+  return `${num(boxes)}박스+${rem}포`;
+}
+
 function toast(msg) {
   const el = document.getElementById('toast');
   el.textContent = msg;
@@ -596,21 +606,25 @@ async function loadDashboard() {
         <div class="label">현재 재고</div>
         <div class="value">${num(d.stock)}</div>
         <div class="sub">포</div>
+        <div class="sub">${boxStr(d.stock, size)}</div>
       </div>
       <div class="stat-card stat-receipt">
         <div class="label">이달 입고</div>
         <div class="value">${num(d.receipt)}</div>
-        <div class="sub">${num(d.receiptBoxes)}박스</div>
+        <div class="sub">포</div>
+        <div class="sub">${boxStr(d.receipt, size)}</div>
       </div>
       <div class="stat-card stat-presc">
         <div class="label">이달 처방</div>
         <div class="value">${num(d.prescription)}</div>
         <div class="sub">포</div>
+        <div class="sub">${boxStr(d.prescription, size)}</div>
       </div>
       <div class="stat-card ${d.usage > 0 ? 'stat-undeliv' : 'stat-stock'}">
         <div class="label">이달 사용</div>
         <div class="value">${num(d.usage)}</div>
         <div class="sub">포</div>
+        <div class="sub">${boxStr(d.usage, size)}</div>
       </div>
     `;
   }
@@ -893,7 +907,8 @@ async function loadReport() {
             : `✅ 전량 입고 완료`}
         </div>
         <div style="margin-top:8px;padding:10px;background:var(--gray-light);border-radius:8px;font-size:13px;text-align:center;font-weight:600">
-          📦 현재 재고: ${num(d.stock)}포
+          📦 현재 재고: ${num(d.stock)}포<br>
+          <span style="font-size:11px;font-weight:400;opacity:.7">${boxStr(d.stock, size)}</span>
         </div>
       </div>
     `;
