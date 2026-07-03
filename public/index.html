@@ -604,26 +604,22 @@ async function loadDashboard() {
     document.getElementById(`stat-${size}`).innerHTML = `
       <div class="stat-card stat-stock">
         <div class="label">현재 재고</div>
-        <div class="value">${num(d.stock)}</div>
-        <div class="sub">포</div>
+        <div class="value">${num(d.stock)}<span style="font-size:14px;font-weight:500">포</span></div>
         <div class="sub">${boxStr(d.stock, size)}</div>
       </div>
       <div class="stat-card stat-receipt">
         <div class="label">이달 입고</div>
-        <div class="value">${num(d.receipt)}</div>
-        <div class="sub">포</div>
+        <div class="value">${num(d.receipt)}<span style="font-size:14px;font-weight:500">포</span></div>
         <div class="sub">${boxStr(d.receipt, size)}</div>
       </div>
       <div class="stat-card stat-presc">
         <div class="label">이달 처방</div>
-        <div class="value">${num(d.prescription)}</div>
-        <div class="sub">포</div>
+        <div class="value">${num(d.prescription)}<span style="font-size:14px;font-weight:500">포</span></div>
         <div class="sub">${boxStr(d.prescription, size)}</div>
       </div>
       <div class="stat-card ${d.usage > 0 ? 'stat-undeliv' : 'stat-stock'}">
         <div class="label">이달 사용</div>
-        <div class="value">${num(d.usage)}</div>
-        <div class="sub">포</div>
+        <div class="value">${num(d.usage)}<span style="font-size:14px;font-weight:500">포</span></div>
         <div class="sub">${boxStr(d.usage, size)}</div>
       </div>
     `;
