@@ -27,8 +27,6 @@
     color: var(--text);
     font-size: 15px;
   }
-
-  /* 헤더 */
   header {
     background: var(--blue);
     color: white;
@@ -43,8 +41,6 @@
   }
   header h1 { font-size: 17px; font-weight: 700; }
   header span { font-size: 12px; opacity: .85; }
-
-  /* 탭 바 */
   .tabs {
     display: flex;
     background: white;
@@ -71,12 +67,8 @@
     transition: all .15s;
   }
   .tab-btn.active { color: var(--blue); border-bottom-color: var(--blue); font-weight: 600; }
-
-  /* 콘텐츠 */
   .content { display: none; padding: 16px; max-width: 600px; margin: 0 auto; }
   .content.active { display: block; }
-
-  /* 카드 */
   .card {
     background: white;
     border-radius: 12px;
@@ -94,8 +86,6 @@
     align-items: center;
     gap: 6px;
   }
-
-  /* 폼 */
   .form-row { margin-bottom: 12px; }
   .form-row label { display: block; font-size: 13px; color: var(--gray); margin-bottom: 4px; font-weight: 500; }
   .form-row input, .form-row select {
@@ -108,13 +98,8 @@
     background: white;
     -webkit-appearance: none;
   }
-  .form-row input:focus, .form-row select:focus {
-    outline: none;
-    border-color: var(--blue);
-  }
+  .form-row input:focus, .form-row select:focus { outline: none; border-color: var(--blue); }
   .form-row.inline { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-
-  /* 버튼 */
   .btn {
     width: 100%;
     padding: 12px;
@@ -139,8 +124,6 @@
     background: var(--red-light);
     color: var(--red);
   }
-
-  /* 자동계산 배지 */
   .auto-badge {
     background: var(--green-light);
     color: var(--green);
@@ -153,14 +136,8 @@
     margin-top: -4px;
     margin-bottom: 12px;
   }
-
-  /* 요약 카드 (대시보드) */
   .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
-  .stat-card {
-    border-radius: 10px;
-    padding: 14px;
-    text-align: center;
-  }
+  .stat-card { border-radius: 10px; padding: 14px; text-align: center; }
   .stat-card .label { font-size: 12px; margin-bottom: 4px; font-weight: 500; }
   .stat-card .value { font-size: 24px; font-weight: 700; }
   .stat-card .sub { font-size: 11px; margin-top: 2px; opacity: .7; }
@@ -168,23 +145,11 @@
   .stat-undeliv { background: var(--orange-light); color: var(--orange); }
   .stat-presc { background: var(--blue-light); color: var(--blue); }
   .stat-receipt { background: var(--gray-light); color: var(--text2); }
-
-  /* 테이블 */
   .tbl { width: 100%; border-collapse: collapse; font-size: 13px; }
-  .tbl th {
-    background: var(--gray-light);
-    padding: 8px 6px;
-    text-align: center;
-    font-weight: 600;
-    color: var(--text2);
-    font-size: 12px;
-  }
+  .tbl th { background: var(--gray-light); padding: 8px 6px; text-align: center; font-weight: 600; color: var(--text2); font-size: 12px; }
   .tbl td { padding: 8px 6px; text-align: center; border-bottom: 1px solid var(--border); }
   .tbl tr:last-child td { border-bottom: none; }
   .tbl .total-row { background: #f0f9ff; font-weight: 700; color: var(--blue); }
-  .tbl .grand-row { background: #fef9c3; font-weight: 700; color: #92400e; }
-
-  /* 기록 목록 */
   .record-item {
     display: flex;
     align-items: center;
@@ -198,8 +163,6 @@
   .record-item .right { text-align: right; }
   .badge-200 { background: #dbeafe; color: #1e40af; padding: 2px 8px; border-radius: 20px; font-size: 12px; font-weight: 600; }
   .badge-500 { background: #dcfce7; color: #166534; padding: 2px 8px; border-radius: 20px; font-size: 12px; font-weight: 600; }
-
-  /* 월 선택기 */
   .month-picker {
     display: flex;
     align-items: center;
@@ -211,18 +174,8 @@
     margin-bottom: 14px;
     justify-content: center;
   }
-  .month-picker button {
-    border: none;
-    background: none;
-    font-size: 20px;
-    cursor: pointer;
-    color: var(--blue);
-    padding: 0 8px;
-    line-height: 1;
-  }
+  .month-picker button { border: none; background: none; font-size: 20px; cursor: pointer; color: var(--blue); padding: 0 8px; line-height: 1; }
   .month-picker span { font-size: 16px; font-weight: 700; min-width: 100px; text-align: center; }
-
-  /* 토스트 */
   #toast {
     position: fixed;
     bottom: 24px;
@@ -238,8 +191,6 @@
     white-space: nowrap;
   }
   #toast.show { transform: translateX(-50%) translateY(0); }
-
-  /* 이름 등록 오버레이 */
   #name-overlay {
     position: fixed; inset: 0;
     background: rgba(0,0,0,.6);
@@ -263,8 +214,6 @@
   }
   .name-card input:focus { outline: none; border-color: var(--blue); }
   .name-warning { font-size: 12px; color: var(--orange); margin-bottom: 16px; }
-
-  /* 헤더 입력자 배지 */
   .user-badge {
     background: rgba(255,255,255,.2);
     border-radius: 20px;
@@ -272,8 +221,6 @@
     font-size: 12px;
     font-weight: 600;
   }
-
-  /* 용량 선택 버튼 */
   .size-btn-group { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .size-btn {
     padding: 12px 8px;
@@ -289,23 +236,17 @@
   }
   .size-btn .size-ml { font-size: 17px; font-weight: 700; color: var(--gray); }
   .size-btn .size-sub { font-size: 11px; color: var(--gray); }
-  .size-btn.active {
-    border-color: var(--blue);
-    background: var(--blue-light);
-  }
+  .size-btn.active { border-color: var(--blue); background: var(--blue-light); }
   .size-btn.active .size-ml { color: var(--blue); }
   .size-btn.active .size-sub { color: var(--blue); opacity: .8; }
-
   .empty-msg { text-align: center; color: var(--gray); padding: 20px; font-size: 14px; }
   .section-label {
     font-size: 12px;
     font-weight: 700;
     color: var(--gray);
-    text-transform: uppercase;
     letter-spacing: .05em;
     margin: 16px 0 8px;
   }
-  .divider { border: none; border-top: 1px solid var(--border); margin: 12px 0; }
 </style>
 </head>
 <body>
@@ -327,34 +268,32 @@
 </header>
 
 <div class="tabs">
-  <button class="tab-btn active" onclick="switchTab('dashboard')">📊 현황</button>
-  <button class="tab-btn" onclick="switchTab('prescription')">📋 처방</button>
-  <button class="tab-btn" onclick="switchTab('receipt')">📦 입고</button>
-  <button class="tab-btn" onclick="switchTab('usage')">💊 사용</button>
-  <button class="tab-btn" onclick="switchTab('report')">📈 월간</button>
+  <button class="tab-btn active" onclick="switchTab('dashboard',this)">📊 현황</button>
+  <button class="tab-btn" onclick="switchTab('prescription',this)">📋 처방</button>
+  <button class="tab-btn" onclick="switchTab('receipt',this)">📦 입고</button>
+  <button class="tab-btn" onclick="switchTab('usage',this)">💊 사용</button>
+  <button class="tab-btn" onclick="switchTab('report',this)">📈 월간</button>
+
 </div>
 
-<!-- ───────────── 현황 탭 ───────────── -->
+<!-- 현황 탭 -->
 <div id="tab-dashboard" class="content active">
   <div class="month-picker">
     <button onclick="changeMonth(-1)">‹</button>
     <span id="dash-month-label"></span>
     <button onclick="changeMonth(1)">›</button>
   </div>
-
   <p class="section-label">200ml 현황</p>
   <div class="stat-grid" id="stat-200"></div>
-
   <p class="section-label">500ml 현황</p>
   <div class="stat-grid" id="stat-500"></div>
-
   <div class="card">
     <div class="card-title">⚠️ 미입고 현황</div>
     <div id="undelivered-info"></div>
   </div>
 </div>
 
-<!-- ───────────── 처방 탭 ───────────── -->
+<!-- 처방 탭 -->
 <div id="tab-prescription" class="content">
   <div class="card">
     <div class="card-title">📋 처방 입력</div>
@@ -384,7 +323,6 @@
     </div>
     <button class="btn btn-blue" onclick="savePrescription()">저장</button>
   </div>
-
   <div class="card">
     <div class="card-title">📋 처방 기록</div>
     <div class="month-picker" style="margin-bottom:12px">
@@ -396,7 +334,7 @@
   </div>
 </div>
 
-<!-- ───────────── 입고 탭 ───────────── -->
+<!-- 입고 탭 -->
 <div id="tab-receipt" class="content">
   <div class="card">
     <div class="card-title">📦 입고 입력</div>
@@ -429,7 +367,6 @@
     </div>
     <button class="btn btn-green" onclick="saveReceipt()">저장</button>
   </div>
-
   <div class="card">
     <div class="card-title">📦 입고 기록</div>
     <div class="month-picker" style="margin-bottom:12px">
@@ -441,7 +378,7 @@
   </div>
 </div>
 
-<!-- ───────────── 사용 탭 ───────────── -->
+<!-- 사용 탭 -->
 <div id="tab-usage" class="content">
   <div class="card">
     <div class="card-title">💊 사용 입력</div>
@@ -484,7 +421,6 @@
     </div>
     <button class="btn btn-orange" onclick="saveUsage()">저장</button>
   </div>
-
   <div class="card">
     <div class="card-title">💊 사용 기록</div>
     <div class="month-picker" style="margin-bottom:12px">
@@ -496,33 +432,45 @@
   </div>
 </div>
 
-<!-- ───────────── 월간 보고서 탭 ───────────── -->
+<!-- 월간 보고서 탭 -->
 <div id="tab-report" class="content">
   <div class="month-picker">
     <button onclick="changeReportMonth(-1)">‹</button>
     <span id="report-month-label"></span>
     <button onclick="changeReportMonth(1)">›</button>
   </div>
-
   <button class="btn btn-green" style="margin-bottom:14px" onclick="downloadExcel()">📥 엑셀로 다운로드</button>
-
   <div id="report-200"></div>
   <div id="report-500"></div>
 </div>
 
+
 <div id="toast"></div>
 
-<script>
-const API = '';  // same origin
+<!-- Firebase SDK -->
+<script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.0.0/firebase-app.js';
+import {
+  getFirestore, collection, addDoc, getDocs, deleteDoc, doc,
+  query, where, orderBy, Timestamp
+} from 'https://www.gstatic.com/firebasejs/11.0.0/firebase-firestore.js';
+import { getAuth, signInAnonymously, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/11.0.0/firebase-auth.js';
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAu4S1rXJ0Ro5zaeDw4vxVest6nbbaNmqQ",
+  authDomain: "harmonilan.firebaseapp.com",
+  projectId: "harmonilan",
+  storageBucket: "harmonilan.firebasestorage.app",
+  messagingSenderId: "623849810895",
+  appId: "1:623849810895:web:640aee3b9db839d27500ba"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+const auth = getAuth(app);
 
 // ─── 상태 ────────────────────────────────────────────────────────────────────
-let state = {
-  dash: { year: 0, month: 0 },
-  presc: { year: 0, month: 0 },
-  recv: { year: 0, month: 0 },
-  use: { year: 0, month: 0 },
-  report: { year: 0, month: 0 },
-};
+let state = { dash:{}, presc:{}, recv:{}, use:{}, report:{} };
 
 function initMonths() {
   const now = new Date();
@@ -534,8 +482,8 @@ function initMonths() {
 function fmtMonth(y, m) { return `${y}년 ${m}월`; }
 function todayStr() { return new Date().toISOString().slice(0, 10); }
 function num(n) { return Number(n).toLocaleString(); }
+function ym(y, m) { return `${y}-${String(m).padStart(2,'0')}`; }
 
-// 포수를 "박스+짜투리포" 형식으로 변환
 function boxStr(pouches, size) {
   const perBox = size === 200 ? 22 : 15;
   const boxes = Math.floor(pouches / perBox);
@@ -552,26 +500,46 @@ function toast(msg) {
   setTimeout(() => el.classList.remove('show'), 2200);
 }
 
-async function api(path, method = 'GET', body) {
-  const opts = { method, headers: { 'Content-Type': 'application/json' } };
-  if (body) opts.body = JSON.stringify(body);
-  const res = await fetch(path, opts);
-  return res.json();
+// ─── Firestore 헬퍼 ──────────────────────────────────────────────────────────
+async function getByMonth(colName, year, month) {
+  const prefix = ym(year, month);
+  const start = prefix + '-01';
+  const end = prefix + '-32';
+  const q = query(
+    collection(db, colName),
+    where('date', '>=', start),
+    where('date', '<=', end),
+    orderBy('date', 'desc')
+  );
+  const snap = await getDocs(q);
+  return snap.docs.map(d => ({ id: d.id, ...d.data() }));
+}
+
+async function getAll(colName) {
+  const snap = await getDocs(collection(db, colName));
+  return snap.docs.map(d => ({ id: d.id, ...d.data() }));
+}
+
+async function addRecord(colName, data) {
+  return addDoc(collection(db, colName), { ...data, created_at: new Date().toISOString() });
+}
+
+async function delRecord(colName, id) {
+  return deleteDoc(doc(db, colName, id));
 }
 
 // ─── 탭 전환 ─────────────────────────────────────────────────────────────────
-function switchTab(name) {
+window.switchTab = function(name, btn) {
   document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
   document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
   document.getElementById(`tab-${name}`).classList.add('active');
-  event.currentTarget.classList.add('active');
-
+  btn.classList.add('active');
   if (name === 'dashboard') loadDashboard();
-  if (name === 'prescription') { loadPrescriptions(); }
-  if (name === 'receipt') { loadReceipts(); }
-  if (name === 'usage') { loadUsages(); }
+  if (name === 'prescription') loadPrescriptions();
+  if (name === 'receipt') loadReceipts();
+  if (name === 'usage') loadUsages();
   if (name === 'report') loadReport();
-}
+};
 
 // ─── 월 변경 ─────────────────────────────────────────────────────────────────
 function shiftMonth(key, delta) {
@@ -581,89 +549,92 @@ function shiftMonth(key, delta) {
   if (month < 1) { month = 12; year--; }
   state[key] = { year, month };
 }
-
-function changeMonth(d) { shiftMonth('dash', d); loadDashboard(); }
-function changePrescMonth(d) { shiftMonth('presc', d); loadPrescriptions(); }
-function changeRecvMonth(d) { shiftMonth('recv', d); loadReceipts(); }
-function changeUseMonth(d) { shiftMonth('use', d); loadUsages(); }
-function changeReportMonth(d) { shiftMonth('report', d); loadReport(); }
-
-function downloadExcel() {
-  const { year, month } = state.report;
-  window.location.href = `/api/export?year=${year}&month=${month}`;
-}
+window.changeMonth = d => { shiftMonth('dash', d); loadDashboard(); };
+window.changePrescMonth = d => { shiftMonth('presc', d); loadPrescriptions(); };
+window.changeRecvMonth = d => { shiftMonth('recv', d); loadReceipts(); };
+window.changeUseMonth = d => { shiftMonth('use', d); loadUsages(); };
+window.changeReportMonth = d => { shiftMonth('report', d); loadReport(); };
 
 // ─── 대시보드 ─────────────────────────────────────────────────────────────────
 async function loadDashboard() {
   const { year, month } = state.dash;
   document.getElementById('dash-month-label').textContent = fmtMonth(year, month);
-  const data = await api(`/api/summary?year=${year}&month=${month}`);
+
+  const [prescList, recvList, useList, allRecv, allUse] = await Promise.all([
+    getByMonth('prescriptions', year, month),
+    getByMonth('receipts', year, month),
+    getByMonth('usages', year, month),
+    getAll('receipts'),
+    getAll('usages'),
+  ]);
 
   for (const size of [200, 500]) {
-    const d = data[size];
+    const prescription = prescList.filter(r => r.size === size).reduce((s, r) => s + r.pouches, 0);
+    const receipt = recvList.filter(r => r.size === size).reduce((s, r) => s + r.pouches, 0);
+    const usage = useList.filter(r => r.size === size).reduce((s, r) => s + r.pouches, 0);
+    const stockRecv = allRecv.filter(r => r.size === size).reduce((s, r) => s + r.pouches, 0);
+    const stockUse = allUse.filter(r => r.size === size).reduce((s, r) => s + r.pouches, 0);
+    const stock = stockRecv - stockUse;
+    const undelivered = prescription - receipt;
+
     document.getElementById(`stat-${size}`).innerHTML = `
       <div class="stat-card stat-stock">
         <div class="label">현재 재고</div>
-        <div class="value">${num(d.stock)}<span style="font-size:14px;font-weight:500">포</span></div>
-        <div class="sub">${boxStr(d.stock, size)}</div>
+        <div class="value">${num(stock)}<span style="font-size:14px;font-weight:500">포</span></div>
+        <div class="sub">${boxStr(stock, size)}</div>
       </div>
       <div class="stat-card stat-receipt">
         <div class="label">이달 입고</div>
-        <div class="value">${num(d.receipt)}<span style="font-size:14px;font-weight:500">포</span></div>
-        <div class="sub">${boxStr(d.receipt, size)}</div>
+        <div class="value">${num(receipt)}<span style="font-size:14px;font-weight:500">포</span></div>
+        <div class="sub">${boxStr(receipt, size)}</div>
       </div>
       <div class="stat-card stat-presc">
         <div class="label">이달 처방</div>
-        <div class="value">${num(d.prescription)}<span style="font-size:14px;font-weight:500">포</span></div>
-        <div class="sub">${boxStr(d.prescription, size)}</div>
+        <div class="value">${num(prescription)}<span style="font-size:14px;font-weight:500">포</span></div>
+        <div class="sub">${boxStr(prescription, size)}</div>
       </div>
-      <div class="stat-card ${d.usage > 0 ? 'stat-undeliv' : 'stat-stock'}">
+      <div class="stat-card ${usage > 0 ? 'stat-undeliv' : 'stat-stock'}">
         <div class="label">이달 사용</div>
-        <div class="value">${num(d.usage)}<span style="font-size:14px;font-weight:500">포</span></div>
-        <div class="sub">${boxStr(d.usage, size)}</div>
+        <div class="value">${num(usage)}<span style="font-size:14px;font-weight:500">포</span></div>
+        <div class="sub">${boxStr(usage, size)}</div>
       </div>
     `;
-  }
 
-  // 미입고
-  let html = '';
-  for (const size of [200, 500]) {
-    const d = data[size];
-    const undeliv = d.undelivered;
-    const color = undeliv > 0 ? 'var(--orange)' : 'var(--green)';
-    const icon = undeliv > 0 ? '⚠️' : '✅';
-    html += `<div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--border)">
-      <span>${icon} <strong>${size}ml</strong></span>
-      <span style="color:${color};font-weight:700">${undeliv > 0 ? `미입고 ${num(undeliv)}포` : '정상 입고'}</span>
-    </div>`;
+    const color = undelivered > 0 ? 'var(--orange)' : 'var(--green)';
+    const icon = undelivered > 0 ? '⚠️' : '✅';
+    document.getElementById('undelivered-info').innerHTML += `
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--border)">
+        <span>${icon} <strong>${size}ml</strong></span>
+        <span style="color:${color};font-weight:700">${undelivered > 0 ? `미입고 ${num(undelivered)}포` : '정상 입고'}</span>
+      </div>`;
   }
-  document.getElementById('undelivered-info').innerHTML = html;
 }
 
 // ─── 처방 ─────────────────────────────────────────────────────────────────────
-function initPrescForm() {
-  document.getElementById('presc-date').value = todayStr();
-}
+window.selectSizePresc = function(btn) {
+  btn.closest('.size-btn-group').querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('presc-size').value = btn.dataset.size;
+};
 
-async function savePrescription() {
+window.savePrescription = async function() {
   const date = document.getElementById('presc-date').value;
-  const size = document.getElementById('presc-size').value;
-  const pouches = document.getElementById('presc-pouches').value;
+  const size = Number(document.getElementById('presc-size').value);
+  const pouches = Number(document.getElementById('presc-pouches').value);
   const note = document.getElementById('presc-note').value;
   const entered_by = getUser();
   if (!date || !pouches) { toast('날짜와 포수를 입력하세요'); return; }
-  await api('/api/prescriptions', 'POST', { date, size: Number(size), pouches: Number(pouches), entered_by, note });
+  await addRecord('prescriptions', { date, size, pouches, entered_by, note });
   toast('처방이 저장되었습니다');
   document.getElementById('presc-pouches').value = '';
   document.getElementById('presc-note').value = '';
   loadPrescriptions();
-  loadDashboard();
-}
+};
 
 async function loadPrescriptions() {
   const { year, month } = state.presc;
   document.getElementById('presc-month-label').textContent = fmtMonth(year, month);
-  const data = await api(`/api/prescriptions?year=${year}&month=${month}`);
+  const data = await getByMonth('prescriptions', year, month);
   const el = document.getElementById('presc-list');
   if (!data.length) { el.innerHTML = '<div class="empty-msg">기록이 없습니다</div>'; return; }
   el.innerHTML = data.map(r => `
@@ -673,45 +644,29 @@ async function loadPrescriptions() {
         <div class="sub">${num(r.pouches)}포 · 👤${r.entered_by}${r.note ? ' · ' + r.note : ''}</div>
       </div>
       <div class="right">
-        <button class="btn-sm" onclick="delPrescription(${r.id})">삭제</button>
+        <button class="btn-sm" onclick="delPrescription('${r.id}')">삭제</button>
       </div>
     </div>
   `).join('');
 }
 
-async function delPrescription(id) {
+window.delPrescription = async function(id) {
   if (!confirm('삭제하시겠습니까?')) return;
-  await api(`/api/prescriptions/${id}`, 'DELETE');
+  await delRecord('prescriptions', id);
   toast('삭제되었습니다');
   loadPrescriptions();
   loadDashboard();
-}
+};
 
 // ─── 입고 ─────────────────────────────────────────────────────────────────────
-function initRecvForm() {
-  document.getElementById('recv-date').value = todayStr();
-}
-
-function selectSize(btn) {
+window.selectSize = function(btn) {
   btn.closest('.size-btn-group').querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
   document.getElementById('recv-size').value = btn.dataset.size;
   calcRecvPouches();
-}
+};
 
-function selectSizePresc(btn) {
-  btn.closest('.size-btn-group').querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  document.getElementById('presc-size').value = btn.dataset.size;
-}
-
-function selectSizeUse(btn) {
-  btn.closest('.size-btn-group').querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  document.getElementById('use-size').value = btn.dataset.size;
-}
-
-function calcRecvPouches() {
+window.calcRecvPouches = function() {
   const size = Number(document.getElementById('recv-size').value);
   const boxes = Number(document.getElementById('recv-boxes').value);
   const perBox = size === 200 ? 22 : 15;
@@ -723,28 +678,29 @@ function calcRecvPouches() {
     badge.textContent = '박스 수를 입력하면 포수가 자동 계산됩니다';
     badge.style.background = 'var(--gray-light)';
   }
-}
+};
 
-async function saveReceipt() {
+window.saveReceipt = async function() {
   const date = document.getElementById('recv-date').value;
-  const size = document.getElementById('recv-size').value;
-  const boxes = document.getElementById('recv-boxes').value;
+  const size = Number(document.getElementById('recv-size').value);
+  const boxes = Number(document.getElementById('recv-boxes').value);
   const note = document.getElementById('recv-note').value;
   const entered_by = getUser();
   if (!date || !boxes) { toast('날짜와 박스 수를 입력하세요'); return; }
-  const result = await api('/api/receipts', 'POST', { date, size: Number(size), boxes: Number(boxes), entered_by, note });
-  toast(`저장 완료! ${num(result.pouches)}포 입고`);
+  const perBox = size === 200 ? 22 : 15;
+  const pouches = boxes * perBox;
+  await addRecord('receipts', { date, size, boxes, pouches, entered_by, note });
+  toast(`저장 완료! ${num(pouches)}포 입고`);
   document.getElementById('recv-boxes').value = '';
   document.getElementById('recv-note').value = '';
   calcRecvPouches();
   loadReceipts();
-  loadDashboard();
-}
+};
 
 async function loadReceipts() {
   const { year, month } = state.recv;
   document.getElementById('recv-month-label').textContent = fmtMonth(year, month);
-  const data = await api(`/api/receipts?year=${year}&month=${month}`);
+  const data = await getByMonth('receipts', year, month);
   const el = document.getElementById('recv-list');
   if (!data.length) { el.innerHTML = '<div class="empty-msg">기록이 없습니다</div>'; return; }
   el.innerHTML = data.map(r => `
@@ -754,138 +710,147 @@ async function loadReceipts() {
         <div class="sub">${r.boxes}박스 = ${num(r.pouches)}포 · 👤${r.entered_by}${r.note ? ' · ' + r.note : ''}</div>
       </div>
       <div class="right">
-        <button class="btn-sm" onclick="delReceipt(${r.id})">삭제</button>
+        <button class="btn-sm" onclick="delReceipt('${r.id}')">삭제</button>
       </div>
     </div>
   `).join('');
 }
 
-async function delReceipt(id) {
+window.delReceipt = async function(id) {
   if (!confirm('삭제하시겠습니까?')) return;
-  await api(`/api/receipts/${id}`, 'DELETE');
+  await delRecord('receipts', id);
   toast('삭제되었습니다');
   loadReceipts();
   loadDashboard();
-}
+};
 
 // ─── 사용 ─────────────────────────────────────────────────────────────────────
-function initUseForm() {
-  document.getElementById('use-date').value = todayStr();
-}
+window.selectSizeUse = function(btn) {
+  btn.closest('.size-btn-group').querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('use-size').value = btn.dataset.size;
+};
 
-async function saveUsage() {
+window.saveUsage = async function() {
   const date = document.getElementById('use-date').value;
-  const floor = document.getElementById('use-floor').value;
-  const size = document.getElementById('use-size').value;
-  const pouches = document.getElementById('use-pouches').value;
+  const floor = Number(document.getElementById('use-floor').value);
+  const size = Number(document.getElementById('use-size').value);
+  const pouches = Number(document.getElementById('use-pouches').value);
   const note = document.getElementById('use-note').value;
   const entered_by = getUser();
   if (!date || !pouches) { toast('날짜와 포수를 입력하세요'); return; }
-  await api('/api/usages', 'POST', { date, floor: Number(floor), size: Number(size), pouches: Number(pouches), entered_by, note });
+  await addRecord('usages', { date, floor, size, pouches, entered_by, note });
   toast('저장되었습니다');
   document.getElementById('use-pouches').value = '';
   document.getElementById('use-note').value = '';
   loadUsages();
-  loadDashboard();
-}
+};
 
 async function loadUsages() {
   const { year, month } = state.use;
   document.getElementById('use-month-label').textContent = fmtMonth(year, month);
-  const data = await api(`/api/usages?year=${year}&month=${month}`);
+  const data = await getByMonth('usages', year, month);
   const el = document.getElementById('use-list');
   if (!data.length) { el.innerHTML = '<div class="empty-msg">기록이 없습니다</div>'; return; }
-  el.innerHTML = data.map(r => `
+  const sorted = [...data].sort((a,b) => b.date.localeCompare(a.date) || a.floor - b.floor);
+  el.innerHTML = sorted.map(r => `
     <div class="record-item">
       <div>
         <div class="main">${r.date} <span class="badge-${r.size}">${r.size}ml</span> ${r.floor}층</div>
         <div class="sub">${num(r.pouches)}포 · 👤${r.entered_by}${r.note ? ' · ' + r.note : ''}</div>
       </div>
       <div class="right">
-        <button class="btn-sm" onclick="delUsage(${r.id})">삭제</button>
+        <button class="btn-sm" onclick="delUsage('${r.id}')">삭제</button>
       </div>
     </div>
   `).join('');
 }
 
-async function delUsage(id) {
+window.delUsage = async function(id) {
   if (!confirm('삭제하시겠습니까?')) return;
-  await api(`/api/usages/${id}`, 'DELETE');
+  await delRecord('usages', id);
   toast('삭제되었습니다');
   loadUsages();
   loadDashboard();
-}
+};
 
 // ─── 월간 보고서 ─────────────────────────────────────────────────────────────
 async function loadReport() {
   const { year, month } = state.report;
   document.getElementById('report-month-label').textContent = fmtMonth(year, month);
-  const summary = await api(`/api/summary?year=${year}&month=${month}`);
-  const usages = await api(`/api/usages?year=${year}&month=${month}`);
+
+  const [prescList, recvList, useList, allRecv, allUse] = await Promise.all([
+    getByMonth('prescriptions', year, month),
+    getByMonth('receipts', year, month),
+    getByMonth('usages', year, month),
+    getAll('receipts'),
+    getAll('usages'),
+  ]);
 
   for (const size of [200, 500]) {
-    const d = summary[size];
+    const prescription = prescList.filter(r => r.size === size).reduce((s, r) => s + r.pouches, 0);
+    const receiptBoxes = recvList.filter(r => r.size === size).reduce((s, r) => s + r.boxes, 0);
+    const receipt = recvList.filter(r => r.size === size).reduce((s, r) => s + r.pouches, 0);
+    const usage = useList.filter(r => r.size === size).reduce((s, r) => s + r.pouches, 0);
+    const stockRecv = allRecv.filter(r => r.size === size).reduce((s, r) => s + r.pouches, 0);
+    const stockUse = allUse.filter(r => r.size === size).reduce((s, r) => s + r.pouches, 0);
+    const stock = stockRecv - stockUse;
+    const undelivered = prescription - receipt;
 
-    // 날짜별로 층 사용량 집계
+    const sizeUse = useList.filter(r => r.size === size);
     const dateFloorMap = {};
-    usages.filter(u => u.size === size).forEach(u => {
+    sizeUse.forEach(u => {
       if (!dateFloorMap[u.date]) dateFloorMap[u.date] = {};
       dateFloorMap[u.date][u.floor] = (dateFloorMap[u.date][u.floor] || 0) + u.pouches;
     });
     const dates = Object.keys(dateFloorMap).sort();
 
-    // 층별 합계
     const floorTotals = {};
-    for (let f = 2; f <= 7; f++) floorTotals[f] = d.floorUsages[f] || 0;
+    for (let f = 2; f <= 7; f++) {
+      floorTotals[f] = sizeUse.filter(r => r.floor === f).reduce((s, r) => s + r.pouches, 0);
+    }
     const grandTotal = Object.values(floorTotals).reduce((a, b) => a + b, 0);
 
-    let tableRows = '';
-    if (dates.length === 0) {
-      tableRows = `<tr><td colspan="8" style="color:var(--gray);padding:16px">사용 기록이 없습니다</td></tr>`;
-    } else {
-      dates.forEach(dt => {
-        const row = dateFloorMap[dt];
-        const rowTotal = Object.values(row).reduce((a, b) => a + b, 0);
-        tableRows += `<tr>
-          <td>${dt.slice(5)}</td>
-          ${[2,3,4,5,6,7].map(f => `<td>${row[f] || '-'}</td>`).join('')}
-          <td style="font-weight:600">${rowTotal}</td>
-        </tr>`;
-      });
-    }
+    let tableRows = dates.length === 0
+      ? `<tr><td colspan="8" style="color:var(--gray);padding:16px">사용 기록이 없습니다</td></tr>`
+      : dates.map(dt => {
+          const row = dateFloorMap[dt];
+          const rowTotal = Object.values(row).reduce((a, b) => a + b, 0);
+          return `<tr>
+            <td>${dt.slice(5)}</td>
+            ${[2,3,4,5,6,7].map(f => `<td>${row[f] || '-'}</td>`).join('')}
+            <td style="font-weight:600">${rowTotal}</td>
+          </tr>`;
+        }).join('');
 
-    const html = `
+    document.getElementById(`report-${size}`).innerHTML = `
       <div class="card">
         <div class="card-title">${size === 200 ? '💙' : '💚'} ${size}ml 월간 보고서</div>
-
         <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:14px">
           <div style="background:var(--blue-light);border-radius:8px;padding:10px;text-align:center">
             <div style="font-size:11px;color:var(--blue);font-weight:600">처방</div>
-            <div style="font-size:18px;font-weight:700;color:var(--blue)">${num(d.prescription)}</div>
+            <div style="font-size:18px;font-weight:700;color:var(--blue)">${num(prescription)}</div>
             <div style="font-size:11px;color:var(--gray)">포</div>
           </div>
           <div style="background:var(--green-light);border-radius:8px;padding:10px;text-align:center">
             <div style="font-size:11px;color:var(--green);font-weight:600">입고</div>
-            <div style="font-size:18px;font-weight:700;color:var(--green)">${num(d.receipt)}</div>
-            <div style="font-size:11px;color:var(--gray)">${d.receiptBoxes}박스</div>
+            <div style="font-size:18px;font-weight:700;color:var(--green)">${num(receipt)}</div>
+            <div style="font-size:11px;color:var(--gray)">${receiptBoxes}박스</div>
           </div>
           <div style="background:var(--orange-light);border-radius:8px;padding:10px;text-align:center">
             <div style="font-size:11px;color:var(--orange);font-weight:600">사용</div>
-            <div style="font-size:18px;font-weight:700;color:var(--orange)">${num(d.usage)}</div>
+            <div style="font-size:18px;font-weight:700;color:var(--orange)">${num(usage)}</div>
             <div style="font-size:11px;color:var(--gray)">포</div>
           </div>
         </div>
-
         <div style="font-size:13px;font-weight:600;margin-bottom:8px">층별 사용량</div>
         <div style="overflow-x:auto">
           <table class="tbl">
-            <thead>
-              <tr>
-                <th>날짜</th>
-                ${[2,3,4,5,6,7].map(f => `<th>${f}층</th>`).join('')}
-                <th>합계</th>
-              </tr>
-            </thead>
+            <thead><tr>
+              <th>날짜</th>
+              ${[2,3,4,5,6,7].map(f => `<th>${f}층</th>`).join('')}
+              <th>합계</th>
+            </tr></thead>
             <tbody>
               ${tableRows}
               <tr class="total-row">
@@ -896,37 +861,191 @@ async function loadReport() {
             </tbody>
           </table>
         </div>
-
-        <div style="margin-top:12px;padding:10px;background:${d.undelivered > 0 ? 'var(--orange-light)' : 'var(--green-light)'};border-radius:8px;font-size:13px;text-align:center;font-weight:600;color:${d.undelivered > 0 ? 'var(--orange)' : 'var(--green)'}">
-          ${d.undelivered > 0
-            ? `⚠️ 미입고 ${num(d.undelivered)}포 (처방 ${num(d.prescription)}포 - 입고 ${num(d.receipt)}포)`
+        <div style="margin-top:12px;padding:10px;background:${undelivered > 0 ? 'var(--orange-light)' : 'var(--green-light)'};border-radius:8px;font-size:13px;text-align:center;font-weight:600;color:${undelivered > 0 ? 'var(--orange)' : 'var(--green)'}">
+          ${undelivered > 0
+            ? `⚠️ 미입고 ${num(undelivered)}포 (처방 ${num(prescription)}포 - 입고 ${num(receipt)}포)`
             : `✅ 전량 입고 완료`}
         </div>
         <div style="margin-top:8px;padding:10px;background:var(--gray-light);border-radius:8px;font-size:13px;text-align:center;font-weight:600">
-          📦 현재 재고: ${num(d.stock)}포<br>
-          <span style="font-size:11px;font-weight:400;opacity:.7">${boxStr(d.stock, size)}</span>
+          📦 현재 재고: ${num(stock)}포<br>
+          <span style="font-size:11px;font-weight:400;opacity:.7">${boxStr(stock, size)}</span>
         </div>
       </div>
     `;
-    document.getElementById(`report-${size}`).innerHTML = html;
   }
 }
 
-// ─── 입력자 관리 ──────────────────────────────────────────────────────────────
+// ─── 엑셀 다운로드 (클라이언트 사이드) ──────────────────────────────────────
+window.downloadExcel = async function() {
+  const { year, month } = state.report;
+  const prefix = ym(year, month);
+
+  const [prescList, recvList, useList, allRecv, allUse] = await Promise.all([
+    getByMonth('prescriptions', year, month),
+    getByMonth('receipts', year, month),
+    getByMonth('usages', year, month),
+    getAll('receipts'),
+    getAll('usages'),
+  ]);
+
+  const XLSX = window.XLSX;
+  const wb = XLSX.utils.book_new();
+
+  // 요약
+  const summaryRows = [['용량','처방(포)','입고(박스)','입고(포)','사용(포)','미입고(포)','현재재고(포)']];
+  for (const size of [200, 500]) {
+    const prescription = prescList.filter(r => r.size === size).reduce((s, r) => s + r.pouches, 0);
+    const receiptBoxes = recvList.filter(r => r.size === size).reduce((s, r) => s + r.boxes, 0);
+    const receipt = recvList.filter(r => r.size === size).reduce((s, r) => s + r.pouches, 0);
+    const usage = useList.filter(r => r.size === size).reduce((s, r) => s + r.pouches, 0);
+    const stockRecv = allRecv.filter(r => r.size === size).reduce((s, r) => s + r.pouches, 0);
+    const stockUse = allUse.filter(r => r.size === size).reduce((s, r) => s + r.pouches, 0);
+    summaryRows.push([`${size}ml`, prescription, receiptBoxes, receipt, usage, prescription - receipt, stockRecv - stockUse]);
+  }
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(summaryRows), '요약');
+
+  // 층별 사용량
+  const floorRows = [['용량','2층','3층','4층','5층','6층','7층','합계']];
+  for (const size of [200, 500]) {
+    const row = [`${size}ml`];
+    let total = 0;
+    for (let f = 2; f <= 7; f++) {
+      const v = useList.filter(r => r.size === size && r.floor === f).reduce((s, r) => s + r.pouches, 0);
+      row.push(v); total += v;
+    }
+    row.push(total);
+    floorRows.push(row);
+  }
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(floorRows), '층별사용량');
+
+  // 처방 상세
+  const prescRows = [['날짜','용량(ml)','처방량(포)','입력자','비고']];
+  [...prescList].sort((a,b) => a.date.localeCompare(b.date))
+    .forEach(p => prescRows.push([p.date, p.size, p.pouches, p.entered_by, p.note || '']));
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(prescRows), '처방기록');
+
+  // 입고 상세
+  const recvRows = [['날짜','용량(ml)','박스수','입고량(포)','입력자','비고']];
+  [...recvList].sort((a,b) => a.date.localeCompare(b.date))
+    .forEach(r => recvRows.push([r.date, r.size, r.boxes, r.pouches, r.entered_by, r.note || '']));
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(recvRows), '입고기록');
+
+  // 사용 상세
+  const useRows = [['날짜','층','용량(ml)','사용량(포)','입력자','비고']];
+  [...useList].sort((a,b) => a.date.localeCompare(b.date) || a.floor - b.floor)
+    .forEach(u => useRows.push([u.date, `${u.floor}층`, u.size, u.pouches, u.entered_by, u.note || '']));
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(useRows), '사용기록');
+
+  XLSX.writeFile(wb, `하모닐란_재고현황_${prefix}.xlsx`);
+};
+
+// ─── 엑셀 가져오기 ───────────────────────────────────────────────────────────
+window.importExcel = async function() {
+  const files = document.getElementById('import-file').files;
+  if (!files.length) { toast('파일을 선택하세요'); return; }
+
+  const result = document.getElementById('import-result');
+  result.innerHTML = '⏳ 가져오는 중...';
+
+  const XLSX = window.XLSX;
+  let totalPresc = 0, totalRecv = 0, totalUse = 0;
+
+  for (const file of files) {
+    const buf = await file.arrayBuffer();
+    const wb = XLSX.read(buf, { type: 'array' });
+
+    // 처방기록: 날짜, 용량(ml), 처방량(포), 입력자, 비고
+    const prescSheet = wb.Sheets['처방기록'];
+    if (prescSheet) {
+      const rows = XLSX.utils.sheet_to_json(prescSheet, { header: 1 });
+      for (let i = 1; i < rows.length; i++) {
+        const [date, size, pouches, entered_by, note] = rows[i];
+        if (!date || !size || !pouches) continue;
+        await addRecord('prescriptions', {
+          date: String(date),
+          size: Number(size),
+          pouches: Number(pouches),
+          entered_by: entered_by || '',
+          note: note || ''
+        });
+        totalPresc++;
+      }
+    }
+
+    // 입고기록: 날짜, 용량(ml), 박스수, 입고량(포), 입력자, 비고
+    const recvSheet = wb.Sheets['입고기록'];
+    if (recvSheet) {
+      const rows = XLSX.utils.sheet_to_json(recvSheet, { header: 1 });
+      for (let i = 1; i < rows.length; i++) {
+        const [date, size, boxes, pouches, entered_by, note] = rows[i];
+        if (!date || !size || !boxes) continue;
+        await addRecord('receipts', {
+          date: String(date),
+          size: Number(size),
+          boxes: Number(boxes),
+          pouches: Number(pouches),
+          entered_by: entered_by || '',
+          note: note || ''
+        });
+        totalRecv++;
+      }
+    }
+
+    // 사용기록: 날짜, 층, 용량(ml), 사용량(포), 입력자, 비고
+    const useSheet = wb.Sheets['사용기록'];
+    if (useSheet) {
+      const rows = XLSX.utils.sheet_to_json(useSheet, { header: 1 });
+      for (let i = 1; i < rows.length; i++) {
+        const [date, floor, size, pouches, entered_by, note] = rows[i];
+        if (!date || !size || !pouches) continue;
+        await addRecord('usages', {
+          date: String(date),
+          floor: Number(String(floor).replace('층', '')),
+          size: Number(size),
+          pouches: Number(pouches),
+          entered_by: entered_by || '',
+          note: note || ''
+        });
+        totalUse++;
+      }
+    }
+  }
+
+  result.innerHTML = `
+    ✅ <strong>가져오기 완료!</strong><br>
+    📋 처방기록: ${totalPresc}건<br>
+    📦 입고기록: ${totalRecv}건<br>
+    💊 사용기록: ${totalUse}건
+  `;
+  toast('데이터 가져오기 완료!');
+};
+
+// ─── 입력자 ───────────────────────────────────────────────────────────────────
 function getUser() { return localStorage.getItem('harmonilan_user') || ''; }
 
-function registerName() {
+window.registerName = function() {
   const name = document.getElementById('name-input').value.trim();
   if (!name) { toast('이름을 입력하세요'); return; }
   localStorage.setItem('harmonilan_user', name);
   document.getElementById('name-overlay').classList.add('hidden');
   document.getElementById('user-badge').textContent = name;
-}
+};
 
 // ─── 초기화 ───────────────────────────────────────────────────────────────────
-(function init() {
-  initMonths();
+let appStarted = false;
 
+onAuthStateChanged(auth, (fbUser) => {
+  if (!fbUser) {
+    signInAnonymously(auth).catch(e => {
+      console.error('인증 실패', e.code, e.message);
+      toast('연결에 실패했습니다. 새로고침 해주세요.');
+    });
+    return;
+  }
+  if (appStarted) return;
+  appStarted = true;
+
+  initMonths();
   const user = getUser();
   if (!user) {
     document.getElementById('name-overlay').classList.remove('hidden');
@@ -934,12 +1053,16 @@ function registerName() {
     document.getElementById('name-overlay').classList.add('hidden');
     document.getElementById('user-badge').textContent = user;
   }
-
-  initPrescForm();
-  initRecvForm();
-  initUseForm();
+  document.getElementById('presc-date').value = todayStr();
+  document.getElementById('recv-date').value = todayStr();
+  document.getElementById('use-date').value = todayStr();
   loadDashboard();
-})();
+});
+
 </script>
+
+<!-- SheetJS (엑셀) -->
+<script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+
 </body>
 </html>
